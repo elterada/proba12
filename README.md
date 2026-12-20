@@ -1,7 +1,6 @@
-na helo
+Time Series Repository to supplement the WS26/27 course I'm taking
 
-szerintem ide töltöm majd fel az összes sztocha programot, amit írok
+Items contained:
 
-matter of fact: töltjük mert ARMIN IS 
-
+1. Yule-Walker estimation for AR(p) models
 
